@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProjectDNA | کشف DNA پشت هر پروژه نرم‌افزاری</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script defer src="/static/js/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/dashboard"><span class="brand-mark">D<span>NA</span></span><span><b>ProjectDNA</b><small>Project Intelligence</small></span></a>
+    <nav id="main-nav"></nav>
+  </aside>
+  <main class="shell">
+    <header class="topbar">
+      <button class="icon-button" id="menu-button" aria-label="Menu">☰</button>
+      <div class="search"><span>⌕</span><input id="global-search" placeholder="جست‌وجوی پروژه..."></div>
+      <div class="top-actions">
+        <button class="icon-button" id="language-button" title="Language">FA</button>
+        <button class="icon-button" title="Notifications">◉</button>
+        <div class="avatar">PA</div>
+      </div>
+    </header>
+    <section id="app" class="content"></section>
+  </main>
+</body>
+</html>
